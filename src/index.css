@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+#section3parent::-webkit-scrollbar{
+    display: none;
+}
